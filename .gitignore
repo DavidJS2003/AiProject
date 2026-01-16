@@ -1,0 +1,8 @@
+# Ignorar entorno virtual
+venv_ia/
+__pycache__/
+*.pyc
+.DS_Store
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
